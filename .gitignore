@@ -1,0 +1,10 @@
+/datasets
+/saved/MVSA_Single
+/figures
+/log
+/prebert
+/dump
+__pycache__
+*.zip
+*.log
+/saved/late_fusion.pth
